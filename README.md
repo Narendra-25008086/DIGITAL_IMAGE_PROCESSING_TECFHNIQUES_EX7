@@ -116,7 +116,8 @@ plt.show()
 
 ~~~
 ## OUTPUT:
-![alt text](image.png)
+<img width="988" height="312" alt="image" src="https://github.com/user-attachments/assets/2f1ee6e0-8af0-4a74-9643-c1174577eeda" />
+
 ## CODE:
 ~~~
 # Apply thresholding
@@ -242,7 +243,8 @@ plt.tight_layout()
 plt.show()
 ~~~
 ## OUTPUT:
-![alt text](image-1.png)
+<img width="1142" height="481" alt="image" src="https://github.com/user-attachments/assets/b6e17ede-0aed-49e6-b64e-b1e3ee483e75" />
+
 # OUTPUT:
 
 The project displays the following results:
